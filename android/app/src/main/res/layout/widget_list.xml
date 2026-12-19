@@ -1,0 +1,10 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_host" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@android:color/transparent">
+ <FrameLayout android:id="@+id/widget_card" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_gravity="center" android:background="@android:color/transparent">
+  <ImageView android:id="@+id/widget_surface" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+  <FrameLayout android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="yes">
+   <FrameLayout android:id="@+id/widget_list_region" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="21dp" android:paddingTop="90dp" android:paddingEnd="21dp" android:paddingBottom="42dp">
+    <ListView android:id="@+id/widget_courses" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:scrollbars="none" android:cacheColorHint="@android:color/transparent"/>
+   </FrameLayout>
+  </FrameLayout>
+ </FrameLayout>
+</FrameLayout>

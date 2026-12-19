@@ -1,0 +1,21 @@
+Ruqiclass 2.2.4 navigation glass adaptation
+
+Press and release spring tuning and independent clear foreground composition:
+GPT-Quota-Glass V0.40.4, Copyright (c) 2026 Quota Glass contributors, MIT License.
+Provided by the user as GPT-Quota-Glass-V0.40.4-liquid-glass-code.zip.
+Relevant sources: GlassDock.java, DockSpring.java, GlassMaterial.java, lens.agsl.
+
+Rounded rectangle SDF, circular refraction and spectral dispersion:
+AndroidLiquidGlass / Backdrop, Copyright 2025 Kyant, Apache License 2.0.
+https://github.com/Kyant0/AndroidLiquidGlass
+The supplied reference identifies upstream kmp commit
+65ab177e90e5c1d8c62e70cf7755841982da65f6.
+
+Changes: Flutter spring simulations, local GPU image-filter input, geometry-only
+capsule enlargement, independent navigation glyph layer, no CPU bitmap capture,
+local material intensity, and existing Ruqiclass accessibility/fallback behavior.
+The application does not link the Compose library or incorporate the reference
+application's accounts, quota, notification or other business features.
+
+Full license texts are bundled in Quota-Glass-MIT.txt and
+Kyant-Backdrop-APACHE-2.0.txt.

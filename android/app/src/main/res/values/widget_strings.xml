@@ -1,0 +1,8 @@
+<resources>
+<string name="widget_small_label">课汐 · 当前与下一节 2×2</string>
+<string name="widget_wide_label">课汐 · 双课程卡 4×2</string>
+<string name="widget_list_label">课汐 · 接下来 4×4</string>
+<string name="widget_small_description">紧凑显示当前或下一节课程、时间与地点</string>
+<string name="widget_wide_description">并列显示当前与下一节课程，突出时间和地点</string>
+<string name="widget_list_description">查看今天剩余课程，也可切换到未来 7 天，点击课程查看详情</string>
+</resources>

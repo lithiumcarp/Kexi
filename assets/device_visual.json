@@ -1,0 +1,2211 @@
+{
+ "高通::sdm660": {
+  "name": "Snapdragon 660",
+  "profile": "light",
+  "sourceIds": [
+   "Q660OFF",
+   "Q660SRC"
+  ]
+ },
+ "高通::sm4350-ac": {
+  "name": "Snapdragon 480+",
+  "profile": "light",
+  "sourceIds": [
+   "QSEC",
+   "Q480P"
+  ]
+ },
+ "高通::sm4375": {
+  "name": "Snapdragon 4 Gen 1",
+  "profile": "light",
+  "sourceIds": [
+   "Q4G1",
+   "QG4SRC"
+  ]
+ },
+ "高通::sm6225-ad": {
+  "name": "Snapdragon 685",
+  "profile": "minimal",
+  "sourceIds": [
+   "Q685",
+   "QSEC"
+  ]
+ },
+ "高通::sm6450": {
+  "name": "Snapdragon 6 Gen 1",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q6G1",
+   "SONY"
+  ]
+ },
+ "高通::sm6475-ab": {
+  "name": "Snapdragon 6 Gen 3",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q6G3",
+   "SONY"
+  ]
+ },
+ "高通::sm7250-aa": {
+  "name": "Snapdragon 765",
+  "profile": "light",
+  "sourceIds": [
+   "QSEC",
+   "Q7"
+  ]
+ },
+ "高通::sm7250-ab": {
+  "name": "Snapdragon 765G",
+  "profile": "light",
+  "sourceIds": [
+   "QSEC",
+   "Q7"
+  ]
+ },
+ "高通::sm7325-ae": {
+  "name": "Snapdragon 778G+",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q778P",
+   "QSEC"
+  ]
+ },
+ "高通::sm7550-ab": {
+  "name": "Snapdragon 7 Gen 3",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q7G3",
+   "Q7"
+  ]
+ },
+ "高通::sm7750-ab": {
+  "name": "Snapdragon 7 Gen 4",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q7",
+   "Q7G4SRC"
+  ]
+ },
+ "高通::sm7435-ab": {
+  "name": "Snapdragon 7s Gen 2",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q7S2",
+   "Q7"
+  ]
+ },
+ "高通::sm7635-ac": {
+  "name": "Snapdragon 7s Gen 4",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q7S4",
+   "Q7"
+  ]
+ },
+ "高通::sm7475-ab": {
+  "name": "Snapdragon 7+ Gen 2",
+  "profile": "balanced",
+  "sourceIds": [
+   "Q7P2",
+   "Q7"
+  ]
+ },
+ "高通::sm8250-ab": {
+  "name": "Snapdragon 865+",
+  "profile": "balanced",
+  "sourceIds": [
+   "QSEC",
+   "Q865SRC"
+  ]
+ },
+ "高通::sm8250-ac": {
+  "name": "Snapdragon 870",
+  "profile": "balanced",
+  "sourceIds": [
+   "QSEC",
+   "Q865SRC"
+  ]
+ },
+ "高通::sm8450": {
+  "name": "Snapdragon 8 Gen 1",
+  "profile": "balanced",
+  "sourceIds": [
+   "QNN",
+   "SONY"
+  ]
+ },
+ "高通::sm8475": {
+  "name": "Snapdragon 8+ Gen 1",
+  "profile": "balanced",
+  "sourceIds": [
+   "QNN",
+   "S1280CC",
+   "Q8P1PDF"
+  ]
+ },
+ "高通::sm8550": {
+  "name": "Snapdragon 8 Gen 2",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G2",
+   "Q8G2SRC"
+  ]
+ },
+ "高通::sm8550-ab": {
+  "name": "Snapdragon 8 Gen 2",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G2",
+   "Q8G2SRC"
+  ]
+ },
+ "高通::sm8650": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G3",
+   "Q8G3SRC"
+  ]
+ },
+ "高通::sm8650-ab": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G3",
+   "Q8G3SRC"
+  ]
+ },
+ "高通::sm8650-aa": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G3",
+   "Q8G3SRC"
+  ]
+ },
+ "高通::sm8650-ac": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8G3",
+   "Q8G3SRC"
+  ]
+ },
+ "高通::sm8635": {
+  "name": "Snapdragon 8s Gen 3",
+  "profile": "refined",
+  "sourceIds": [
+   "Q8S3",
+   "Q8S3SRC"
+  ]
+ },
+ "高通::sm8750": {
+  "name": "Snapdragon 8 Elite",
+  "profile": "refined",
+  "sourceIds": [
+   "QE",
+   "WATT"
+  ]
+ },
+ "高通::sm8850": {
+  "name": "Snapdragon 8 Elite Gen 5",
+  "profile": "refined",
+  "sourceIds": [
+   "QE5",
+   "QNN"
+  ]
+ },
+ "高通::sm8850-ac": {
+  "name": "Snapdragon 8 Elite Gen 5",
+  "profile": "refined",
+  "sourceIds": [
+   "QE5",
+   "QNN"
+  ]
+ },
+ "高通::sm8850-1-ad": {
+  "name": "Snapdragon 8 Elite Gen 5",
+  "profile": "refined",
+  "sourceIds": [
+   "QE5",
+   "QNN"
+  ]
+ },
+ "联发科::mt6855v/aza": {
+  "name": "Dimensity 7020",
+  "profile": "light",
+  "sourceIds": [
+   "MT7020",
+   "MT7020LAB"
+  ]
+ },
+ "联发科::mt6781": {
+  "name": "Helio G96",
+  "profile": "light",
+  "sourceIds": [
+   "MTK",
+   "MTG96SRC"
+  ]
+ },
+ "Google::tensor": {
+  "name": "Google Tensor",
+  "profile": "balanced",
+  "sourceIds": [
+   "WATT",
+   "GPLABEL"
+  ]
+ },
+ "Google::gs201": {
+  "name": "Tensor G2",
+  "profile": "balanced",
+  "sourceIds": [
+   "G2PROP",
+   "G2SRC",
+   "CPU"
+  ]
+ },
+ "Google::tensorg4": {
+  "name": "Tensor G4",
+  "profile": "balanced",
+  "sourceIds": [
+   "G4PROP",
+   "WATT"
+  ]
+ },
+ "高通::sm6125": {
+  "name": "Snapdragon 665",
+  "profile": "minimal",
+  "sourceIds": [
+   "SONY",
+   "Q665SRC"
+  ]
+ },
+ "高通::snapdragon439": {
+  "name": "Snapdragon 439",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙439": {
+  "name": "Snapdragon 439",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon460": {
+  "name": "Snapdragon 460",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙460": {
+  "name": "Snapdragon 460",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon480": {
+  "name": "Snapdragon 480",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙480": {
+  "name": "Snapdragon 480",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon480+": {
+  "name": "Snapdragon 480+",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙480+": {
+  "name": "Snapdragon 480+",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon4gen1": {
+  "name": "Snapdragon 4 Gen 1",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙4gen1": {
+  "name": "Snapdragon 4 Gen 1",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon4gen2": {
+  "name": "Snapdragon 4 Gen 2",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙4gen2": {
+  "name": "Snapdragon 4 Gen 2",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon4sgen2": {
+  "name": "Snapdragon 4s Gen 2",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙4sgen2": {
+  "name": "Snapdragon 4s Gen 2",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon625": {
+  "name": "Snapdragon 625",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙625": {
+  "name": "Snapdragon 625",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon662": {
+  "name": "Snapdragon 662",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙662": {
+  "name": "Snapdragon 662",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon665": {
+  "name": "Snapdragon 665",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙665": {
+  "name": "Snapdragon 665",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon680": {
+  "name": "Snapdragon 680",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙680": {
+  "name": "Snapdragon 680",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon685": {
+  "name": "Snapdragon 685",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙685": {
+  "name": "Snapdragon 685",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon660": {
+  "name": "Snapdragon 660",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙660": {
+  "name": "Snapdragon 660",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon695": {
+  "name": "Snapdragon 695",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙695": {
+  "name": "Snapdragon 695",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon6sgen3": {
+  "name": "Snapdragon 6s Gen 3",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙6sgen3": {
+  "name": "Snapdragon 6s Gen 3",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon6gen1": {
+  "name": "Snapdragon 6 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙6gen1": {
+  "name": "Snapdragon 6 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon6gen3": {
+  "name": "Snapdragon 6 Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙6gen3": {
+  "name": "Snapdragon 6 Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon6gen4": {
+  "name": "Snapdragon 6 Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙6gen4": {
+  "name": "Snapdragon 6 Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon6sgen4": {
+  "name": "Snapdragon 6s Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙6sgen4": {
+  "name": "Snapdragon 6s Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon765": {
+  "name": "Snapdragon 765",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙765": {
+  "name": "Snapdragon 765",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon765g": {
+  "name": "Snapdragon 765G",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙765g": {
+  "name": "Snapdragon 765G",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon778g": {
+  "name": "Snapdragon 778G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙778g": {
+  "name": "Snapdragon 778G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon778g+": {
+  "name": "Snapdragon 778G+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙778g+": {
+  "name": "Snapdragon 778G+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon780g": {
+  "name": "Snapdragon 780G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙780g": {
+  "name": "Snapdragon 780G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon782g": {
+  "name": "Snapdragon 782G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙782g": {
+  "name": "Snapdragon 782G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7gen1": {
+  "name": "Snapdragon 7 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7gen1": {
+  "name": "Snapdragon 7 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7gen3": {
+  "name": "Snapdragon 7 Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7gen3": {
+  "name": "Snapdragon 7 Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7gen4": {
+  "name": "Snapdragon 7 Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7gen4": {
+  "name": "Snapdragon 7 Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7sgen2": {
+  "name": "Snapdragon 7s Gen 2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7sgen2": {
+  "name": "Snapdragon 7s Gen 2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7sgen3": {
+  "name": "Snapdragon 7s Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7sgen3": {
+  "name": "Snapdragon 7s Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7sgen4": {
+  "name": "Snapdragon 7s Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7sgen4": {
+  "name": "Snapdragon 7s Gen 4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7+gen2": {
+  "name": "Snapdragon 7+ Gen 2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7+gen2": {
+  "name": "Snapdragon 7+ Gen 2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon7+gen3": {
+  "name": "Snapdragon 7+ Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙7+gen3": {
+  "name": "Snapdragon 7+ Gen 3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon855": {
+  "name": "Snapdragon 855",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙855": {
+  "name": "Snapdragon 855",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon855+": {
+  "name": "Snapdragon 855+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙855+": {
+  "name": "Snapdragon 855+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon860": {
+  "name": "Snapdragon 860",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙860": {
+  "name": "Snapdragon 860",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon865": {
+  "name": "Snapdragon 865",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙865": {
+  "name": "Snapdragon 865",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon865+": {
+  "name": "Snapdragon 865+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙865+": {
+  "name": "Snapdragon 865+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon870": {
+  "name": "Snapdragon 870",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙870": {
+  "name": "Snapdragon 870",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon888": {
+  "name": "Snapdragon 888",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙888": {
+  "name": "Snapdragon 888",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon888+": {
+  "name": "Snapdragon 888+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙888+": {
+  "name": "Snapdragon 888+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8gen1": {
+  "name": "Snapdragon 8 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8gen1": {
+  "name": "Snapdragon 8 Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8+gen1": {
+  "name": "Snapdragon 8+ Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8+gen1": {
+  "name": "Snapdragon 8+ Gen 1",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8gen2": {
+  "name": "Snapdragon 8 Gen 2",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8gen2": {
+  "name": "Snapdragon 8 Gen 2",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8gen3": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8gen3": {
+  "name": "Snapdragon 8 Gen 3",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8sgen3": {
+  "name": "Snapdragon 8s Gen 3",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8sgen3": {
+  "name": "Snapdragon 8s Gen 3",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8sgen4": {
+  "name": "Snapdragon 8s Gen 4",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8sgen4": {
+  "name": "Snapdragon 8s Gen 4",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8gen5": {
+  "name": "Snapdragon 8 Gen 5",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8gen5": {
+  "name": "Snapdragon 8 Gen 5",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8elite": {
+  "name": "Snapdragon 8 Elite",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8elite": {
+  "name": "Snapdragon 8 Elite",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8elitegen5": {
+  "name": "Snapdragon 8 Elite Gen 5",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8elitegen5": {
+  "name": "Snapdragon 8 Elite Gen 5",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8elitegen6": {
+  "name": "Snapdragon 8 Elite Gen 6",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8elitegen6": {
+  "name": "Snapdragon 8 Elite Gen 6",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::snapdragon8eliteextremegen6": {
+  "name": "Snapdragon 8 Elite Extreme Gen 6",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::骁龙8eliteextremegen6": {
+  "name": "Snapdragon 8 Elite Extreme Gen 6",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6020": {
+  "name": "Dimensity 6020",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6020": {
+  "name": "Dimensity 6020",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6080": {
+  "name": "Dimensity 6080",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6080": {
+  "name": "Dimensity 6080",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6100+": {
+  "name": "Dimensity 6100+",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6100+": {
+  "name": "Dimensity 6100+",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6300": {
+  "name": "Dimensity 6300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6300": {
+  "name": "Dimensity 6300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6400": {
+  "name": "Dimensity 6400",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6400": {
+  "name": "Dimensity 6400",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6360": {
+  "name": "Dimensity 6360",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6360": {
+  "name": "Dimensity 6360",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity6500": {
+  "name": "Dimensity 6500",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑6500": {
+  "name": "Dimensity 6500",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7020": {
+  "name": "Dimensity 7020",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7020": {
+  "name": "Dimensity 7020",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7025": {
+  "name": "Dimensity 7025",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7025": {
+  "name": "Dimensity 7025",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7030": {
+  "name": "Dimensity 7030",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7030": {
+  "name": "Dimensity 7030",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7050": {
+  "name": "Dimensity 7050",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7050": {
+  "name": "Dimensity 7050",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7100": {
+  "name": "Dimensity 7100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7100": {
+  "name": "Dimensity 7100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7200": {
+  "name": "Dimensity 7200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7200": {
+  "name": "Dimensity 7200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7300": {
+  "name": "Dimensity 7300",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7300": {
+  "name": "Dimensity 7300",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7300x": {
+  "name": "Dimensity 7300X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7300x": {
+  "name": "Dimensity 7300X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7300e": {
+  "name": "Dimensity 7300e",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7300e": {
+  "name": "Dimensity 7300e",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7350": {
+  "name": "Dimensity 7350",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7350": {
+  "name": "Dimensity 7350",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7360": {
+  "name": "Dimensity 7360",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7360": {
+  "name": "Dimensity 7360",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7400": {
+  "name": "Dimensity 7400",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7400": {
+  "name": "Dimensity 7400",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7400x": {
+  "name": "Dimensity 7400X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7400x": {
+  "name": "Dimensity 7400X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7450": {
+  "name": "Dimensity 7450",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7450": {
+  "name": "Dimensity 7450",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7450x": {
+  "name": "Dimensity 7450X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7450x": {
+  "name": "Dimensity 7450X",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity7500": {
+  "name": "Dimensity 7500",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑7500": {
+  "name": "Dimensity 7500",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8000": {
+  "name": "Dimensity 8000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8000": {
+  "name": "Dimensity 8000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8020": {
+  "name": "Dimensity 8020",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8020": {
+  "name": "Dimensity 8020",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8050": {
+  "name": "Dimensity 8050",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8050": {
+  "name": "Dimensity 8050",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8100": {
+  "name": "Dimensity 8100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8100": {
+  "name": "Dimensity 8100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8200": {
+  "name": "Dimensity 8200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8200": {
+  "name": "Dimensity 8200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8250": {
+  "name": "Dimensity 8250",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8250": {
+  "name": "Dimensity 8250",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8300": {
+  "name": "Dimensity 8300",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8300": {
+  "name": "Dimensity 8300",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8350": {
+  "name": "Dimensity 8350",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8350": {
+  "name": "Dimensity 8350",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8400": {
+  "name": "Dimensity 8400",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8400": {
+  "name": "Dimensity 8400",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8450": {
+  "name": "Dimensity 8450",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8450": {
+  "name": "Dimensity 8450",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8500": {
+  "name": "Dimensity 8500",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8500": {
+  "name": "Dimensity 8500",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity8550": {
+  "name": "Dimensity 8550",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑8550": {
+  "name": "Dimensity 8550",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9000": {
+  "name": "Dimensity 9000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9000": {
+  "name": "Dimensity 9000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9000+": {
+  "name": "Dimensity 9000+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9000+": {
+  "name": "Dimensity 9000+",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9200": {
+  "name": "Dimensity 9200",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9200": {
+  "name": "Dimensity 9200",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9200+": {
+  "name": "Dimensity 9200+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9200+": {
+  "name": "Dimensity 9200+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9300": {
+  "name": "Dimensity 9300",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9300": {
+  "name": "Dimensity 9300",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9300+": {
+  "name": "Dimensity 9300+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9300+": {
+  "name": "Dimensity 9300+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9400": {
+  "name": "Dimensity 9400",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9400": {
+  "name": "Dimensity 9400",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9400+": {
+  "name": "Dimensity 9400+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9400+": {
+  "name": "Dimensity 9400+",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9400e": {
+  "name": "Dimensity 9400e",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9400e": {
+  "name": "Dimensity 9400e",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9500": {
+  "name": "Dimensity 9500",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9500": {
+  "name": "Dimensity 9500",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9500s": {
+  "name": "Dimensity 9500s",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9500s": {
+  "name": "Dimensity 9500s",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9600pro": {
+  "name": "Dimensity 9600 Pro",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9600pro": {
+  "name": "Dimensity 9600 Pro",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity9600m": {
+  "name": "Dimensity 9600M",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑9600m": {
+  "name": "Dimensity 9600M",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity820": {
+  "name": "Dimensity 820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑820": {
+  "name": "Dimensity 820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity1100": {
+  "name": "Dimensity 1100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑1100": {
+  "name": "Dimensity 1100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::dimensity1200": {
+  "name": "Dimensity 1200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::天玑1200": {
+  "name": "Dimensity 1200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog25": {
+  "name": "Helio G25",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog35": {
+  "name": "Helio G35",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog36": {
+  "name": "Helio G36",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog37": {
+  "name": "Helio G37",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog50": {
+  "name": "Helio G50",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::helioa20": {
+  "name": "Helio A20",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::helioa22": {
+  "name": "Helio A22",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::helioa25": {
+  "name": "Helio A25",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop22": {
+  "name": "Helio P22",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop35": {
+  "name": "Helio P35",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog70": {
+  "name": "Helio G70",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog80": {
+  "name": "Helio G80",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog81": {
+  "name": "Helio G81",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog85": {
+  "name": "Helio G85",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog88": {
+  "name": "Helio G88",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog90": {
+  "name": "Helio G90",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog91": {
+  "name": "Helio G91",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog92": {
+  "name": "Helio G92",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog95": {
+  "name": "Helio G95",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog96": {
+  "name": "Helio G96",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog99": {
+  "name": "Helio G99",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog99+": {
+  "name": "Helio G99+",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog100": {
+  "name": "Helio G100",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliog200": {
+  "name": "Helio G200",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop60": {
+  "name": "Helio P60",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop65": {
+  "name": "Helio P65",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop70": {
+  "name": "Helio P70",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop90": {
+  "name": "Helio P90",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "联发科::heliop95": {
+  "name": "Helio P95",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos850": {
+  "name": "Exynos 850",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1280": {
+  "name": "Exynos 1280",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1330": {
+  "name": "Exynos 1330",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos980": {
+  "name": "Exynos 980",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1080": {
+  "name": "Exynos 1080",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos9820": {
+  "name": "Exynos 9820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos9825": {
+  "name": "Exynos 9825",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos990": {
+  "name": "Exynos 990",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos2100": {
+  "name": "Exynos 2100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos2200": {
+  "name": "Exynos 2200",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1380": {
+  "name": "Exynos 1380",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1480": {
+  "name": "Exynos 1480",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1580": {
+  "name": "Exynos 1580",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos1680": {
+  "name": "Exynos 1680",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos2400": {
+  "name": "Exynos 2400",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos2500": {
+  "name": "Exynos 2500",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "三星::exynos2600": {
+  "name": "Exynos 2600",
+  "profile": "refined",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t606": {
+  "name": "T606",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct606": {
+  "name": "T606",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert606": {
+  "name": "T606",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t612": {
+  "name": "T612",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct612": {
+  "name": "T612",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert612": {
+  "name": "T612",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t610": {
+  "name": "T610",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct610": {
+  "name": "T610",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert610": {
+  "name": "T610",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t616": {
+  "name": "T616",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct616": {
+  "name": "T616",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert616": {
+  "name": "T616",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t618": {
+  "name": "T618",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct618": {
+  "name": "T618",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert618": {
+  "name": "T618",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t760": {
+  "name": "T760",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct760": {
+  "name": "T760",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert760": {
+  "name": "T760",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t770": {
+  "name": "T770",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct770": {
+  "name": "T770",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert770": {
+  "name": "T770",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t820": {
+  "name": "T820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct820": {
+  "name": "T820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert820": {
+  "name": "T820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t7250": {
+  "name": "T7250",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct7250": {
+  "name": "T7250",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert7250": {
+  "name": "T7250",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t7255": {
+  "name": "T7255",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct7255": {
+  "name": "T7255",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert7255": {
+  "name": "T7255",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t7280": {
+  "name": "T7280",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct7280": {
+  "name": "T7280",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert7280": {
+  "name": "T7280",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t7300": {
+  "name": "T7300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct7300": {
+  "name": "T7300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert7300": {
+  "name": "T7300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t8300": {
+  "name": "T8300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct8300": {
+  "name": "T8300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert8300": {
+  "name": "T8300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t8200": {
+  "name": "T8200",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct8200": {
+  "name": "T8200",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert8200": {
+  "name": "T8200",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t9300": {
+  "name": "T9300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct9300": {
+  "name": "T9300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert9300": {
+  "name": "T9300",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t8100": {
+  "name": "T8100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct8100": {
+  "name": "T8100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert8100": {
+  "name": "T8100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::t9100": {
+  "name": "T9100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoct9100": {
+  "name": "T9100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "紫光展锐::unisoctigert9100": {
+  "name": "T9100",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensor": {
+  "name": "Google Tensor",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg1": {
+  "name": "Google Tensor",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::tensorg2": {
+  "name": "Tensor G2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg2": {
+  "name": "Tensor G2",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::tensorg3": {
+  "name": "Tensor G3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg3": {
+  "name": "Tensor G3",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg4": {
+  "name": "Tensor G4",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::tensorg5": {
+  "name": "Tensor G5",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg5": {
+  "name": "Tensor G5",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::tensorg6": {
+  "name": "Tensor G6",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "Google::googletensorg6": {
+  "name": "Tensor G6",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin710": {
+  "name": "Kirin 710",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟710": {
+  "name": "Kirin 710",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin710a": {
+  "name": "Kirin 710A",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟710a": {
+  "name": "Kirin 710A",
+  "profile": "minimal",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin810": {
+  "name": "Kirin 810",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟810": {
+  "name": "Kirin 810",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin950": {
+  "name": "Kirin 950",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟950": {
+  "name": "Kirin 950",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin960": {
+  "name": "Kirin 960",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟960": {
+  "name": "Kirin 960",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin970": {
+  "name": "Kirin 970",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟970": {
+  "name": "Kirin 970",
+  "profile": "light",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin980": {
+  "name": "Kirin 980",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟980": {
+  "name": "Kirin 980",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin990": {
+  "name": "Kirin 990",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟990": {
+  "name": "Kirin 990",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin820": {
+  "name": "Kirin 820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟820": {
+  "name": "Kirin 820",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin985": {
+  "name": "Kirin 985",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟985": {
+  "name": "Kirin 985",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin9905g": {
+  "name": "Kirin 990 5G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟9905g": {
+  "name": "Kirin 990 5G",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin9000": {
+  "name": "Kirin 9000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟9000": {
+  "name": "Kirin 9000",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::kirin9000e": {
+  "name": "Kirin 9000E",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "海思/华为::麒麟9000e": {
+  "name": "Kirin 9000E",
+  "profile": "balanced",
+  "evidence": "commercial_label_recommendation_not_benchmark"
+ },
+ "高通::sm8950": {
+  "name": "Snapdragon 8 Elite Gen 6",
+  "profile": "refined",
+  "evidence": "user_confirmed_mapping_pending_direct_primary_link"
+ },
+ "高通::sm8975": {
+  "name": "Snapdragon 8 Elite Extreme Gen 6",
+  "profile": "refined",
+  "evidence": "qualcomm_engineer_primary_mapping"
+ },
+ "高通::sm8350": {
+  "name": "Snapdragon 888 / 888+",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm8250": {
+  "name": "Snapdragon 865 / 870",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm8150": {
+  "name": "Snapdragon 855 / 860",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm7325": {
+  "name": "Snapdragon 778G / 782G",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm7475": {
+  "name": "Snapdragon 7+ Gen 2",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm7435": {
+  "name": "Snapdragon 7s Gen 2",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm7550": {
+  "name": "Snapdragon 7 Gen 3",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm7675": {
+  "name": "Snapdragon 7+ Gen 3",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm6375": {
+  "name": "Snapdragon 695",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm6225": {
+  "name": "Snapdragon 680 / 685",
+  "profile": "minimal",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm4450": {
+  "name": "Snapdragon 4 Gen 2",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "高通::sm8735": {
+  "name": "Snapdragon 8s Gen 4",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6895": {
+  "name": "Dimensity 8000 / 8100 / 8200",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6896": {
+  "name": "Dimensity 8200 / 8300",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6897": {
+  "name": "Dimensity 8300",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6899": {
+  "name": "Dimensity 8400 / 8450",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6983": {
+  "name": "Dimensity 9000 / 9000+",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6985": {
+  "name": "Dimensity 9200 / 9200+",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6989": {
+  "name": "Dimensity 9300 / 9300+",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6991": {
+  "name": "Dimensity 9400 / 9400+",
+  "profile": "refined",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6893": {
+  "name": "Dimensity 1100 / 1200",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6877": {
+  "name": "Dimensity 7050 / 1080",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6886": {
+  "name": "Dimensity 7200",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6878": {
+  "name": "Dimensity 7300",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6833": {
+  "name": "Dimensity 700 / 6020 / 6080",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6835": {
+  "name": "Dimensity 6100+ / 6300",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6789": {
+  "name": "Helio G99",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "联发科::mt6769": {
+  "name": "Helio G70 – G88",
+  "profile": "light",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "三星::s5e9925": {
+  "name": "Exynos 2200",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "Google::gs101": {
+  "name": "Tensor G1",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ },
+ "Google::zuma": {
+  "name": "Tensor G3",
+  "profile": "balanced",
+  "sourceIds": [
+   "R12-PART-NUMBER-ALIAS"
+  ]
+ }
+}
