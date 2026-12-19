@@ -124,7 +124,7 @@ class _PreviewNoticeGateState extends State<PreviewNoticeGate>
                           ),
                           const SizedBox(height: 14),
                           Text(
-                            '当前版本：微曦Glimmer 2.13.15\n版本代号 Venti',
+                            '当前版本：微曦Glimmer Beta 2.0.0\n版本代号 Venti',
                             style: TextStyle(
                               color: theme.colorScheme.onSurfaceVariant,
                               height: 1.6,

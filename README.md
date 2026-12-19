@@ -12,7 +12,7 @@
 
 ## 开发
 
-项目版本为 2.13.15+120，Dart SDK 要求见 `pubspec.yaml`。准备兼容的 Flutter SDK、Android SDK 和 Java 环境后，在项目目录执行：
+项目版本为微曦Glimmer Beta 2.0.0，内部构建号为 121，Dart SDK 要求见 `pubspec.yaml`。准备兼容的 Flutter SDK、Android SDK 和 Java 环境后，在项目目录执行：
 
 ```shell
 flutter pub get
